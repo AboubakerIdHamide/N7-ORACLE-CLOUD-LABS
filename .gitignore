@@ -1,0 +1,40 @@
+# Maven output and packaged artifacts
+target/
+**/target/
+*.jar
+
+# Local Spark output and state
+spark-warehouse/
+.checkpoints/
+**/checkpoint/
+**/checkpoints/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+ssh-key*
+credentials*
+
+# Local tooling and Python/report build output
+.idea/
+.vscode/
+__pycache__/
+.venv/
+venv/
+deliverables/qa/
+deliverables/qa-*/
+deliverables/assets/*-focus.png
+
+# Superseded or inconclusive captures, not used by the report
+/evidence/13-master-log-list.png
+/evidence/14-worker1-log-list.png
+/evidence/15-worker2-log-list.png
+/evidence/22-worker1-stop-check.png
+/evidence/23-worker2-stop-check.png
+
+# OS files
+.DS_Store
+Thumbs.db
